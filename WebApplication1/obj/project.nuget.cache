@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YkzfSp+5xos=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ARANRAJ\\Desktop\\c#\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ARANRAJ\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\ARANRAJ\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
